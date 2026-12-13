@@ -2,7 +2,7 @@
 
 I tested whether custom physics-and-ecosystem simulations can overcome real-world time-series data scarcity by pretraining forecasting models on synthetic time series data before fine-tuning on real field observations. Evaluated on 15,844 out-of-sample weekly forecasts across 83 U.S. NEON and VERA sites, simulation pretraining delivers ~4x real-world data efficiency, predictable compute scaling (`R² = 0.98–0.99`), and a 25.1% reduction in forecast error (`0.251` skill) relative to the historical seasonal average.
 
-📄 Full Report: [Pretraining Ecological Forecasters on Simulations (PDF)](./Pretraining_Ecological_Forecasters_on_Simulations.pdf)
+📄 Full Report: [Pretraining Ecological Forecasters on Simulations (PDF)](./Pretraining%20Ecological%20Forecasters%20on%20Simulations.pdf)
 
 ---
 
@@ -25,18 +25,18 @@ The final system reaches **0.251 overall skill** and **0.253 across the 15 ecolo
 
 Across every real training data fraction tested (`6%`, `25%`, `50%`, `100%`), simulation pretraining improves real-world forecast skill by `+0.018` to `+0.022`. A simulation-pretrained model fine-tuned on 25% of real data (`0.190`) outperforms a model trained on 100% of real data alone (`0.185`).
 
-![Real-world data efficiency curve](./figures/fig1_data_efficiency.png)
+![Real-world data efficiency curve](./fig1_data_efficiency.png)
 
 ### Pretraining Compute Scaling
 
 Across two orders of magnitude of pretraining compute (`model size × training steps`), real-world forecast skill climbs log-linearly before reaching a clear plateau: +0.0027 per doubling when fine-tuned on 6% of real data (`R² = 0.98`) and +0.0036 per doubling on 25% of real data (`R² = 0.99`).
 
-![Pretraining compute scaling curves](./figures/fig2_scaling_curves.png)
+![Pretraining compute scaling curves](./fig2_scaling_curves.png)
 
 
 ### Performance Across All 18 Real-World Variables
 
-![Per-variable forecast skill across NEON and VERA](./figures/fig3_variable_skill.png)
+![Per-variable forecast skill across NEON and VERA](./fig3_variable_skill.png)
 
 ---
 
