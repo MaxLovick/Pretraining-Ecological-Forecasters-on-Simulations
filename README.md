@@ -54,7 +54,7 @@ Across two orders of magnitude of pretraining compute (`model size × training s
 
 ---
 
-## Limits, Next Steps & Source Code
+## Limits and Next Steps
 
 Once pretraining hits the current plateau, longer training, finer map grids, and additional planets leave accuracy unchanged—pointing to two structural bottlenecks: (1) the forecaster currently predicts one variable at a time rather than modeling cross-variable causality, and (2) coarse spatial grid cells smooth out local weather extremes.
 
